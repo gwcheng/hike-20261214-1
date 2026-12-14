@@ -14,6 +14,11 @@ table{width:100%;border-collapse:collapse}td{border-bottom:2px dashed #141414;pa
 .xp{border:3px solid #141414;border-radius:999px;background:#fff;height:22px;overflow:hidden}
 .xpf{height:100%;width:0%;background:repeating-linear-gradient(45deg,#ff8fab 0 14px,#ffb3c6 14px 28px)}
 ul{list-style:none;padding:0;margin:6px 0}li{padding:5px 0;font-weight:600}
+.gear{display:flex;align-items:center;gap:10px;cursor:pointer;padding:7px 6px;border-radius:12px}
+.gear:active{background:#fff3c4}
+.gear input{width:28px;height:28px;flex:none;margin:0;accent-color:#ff4d6d;cursor:pointer}
+.gear.done span{text-decoration:line-through;opacity:.55}
+.hint{font-size:13px;color:#4a5568;font-weight:700;margin:10px 0 0}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:560px){.cols{grid-template-columns:1fr}}
 .photos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
 .pol{background:#fff;border:3px solid #141414;border-radius:6px;box-shadow:5px 5px 0 rgba(20,20,20,.85);padding:8px 8px 10px;margin:0;width:min(300px,86vw)}
@@ -21,13 +26,45 @@ ul{list-style:none;padding:0;margin:6px 0}li{padding:5px 0;font-weight:600}
 .foot{text-align:center;margin-top:28px;font-weight:800;letter-spacing:2px;font-size:12px}
 </style></head><body><div class="wrap">
 <header class="hero"><div class="pix">★ HIKING ARCADE ★</div><h1>玉山主峰</h1>
-<div><span class="tag">2027-06-12 → 2027-06-13</span><span class="tag">2 天 1 夜</span><span class="tag">裝備完成 0%</span></div>
-<div class="xp" style="margin-top:16px"><div class="xpf"></div></div>
+<div><span class="tag">2027-06-12 → 2027-06-13</span><span class="tag">2 天 1 夜</span><span class="tag" id="xppct">裝備完成 0%</span></div>
+<div class="xp" style="margin-top:16px"><div class="xpf" id="xpfill"></div></div>
 </header>
 <section class="card"><div class="stage">STAGE 1</div><h3>第 1 天 · 2027-06-12</h3></section><section class="card"><div class="stage">STAGE 2</div><h3>第 2 天 · 2027-06-13</h3></section>
 <section class="card"><span class="stage">SAVE POINT</span><h2>住宿資訊</h2><ul><li><b>住宿</b> 排雲山莊 <span class="dim">床位12-15</span></li></ul></section>
 <section class="card"><span class="stage">COIN</span><h2>預算</h2><table><tr><td>車資</td><td class="r">NT$ 500</td><td>未付</td><td class="dim"></td></tr><tr><td>山屋規費</td><td class="r">NT$ 1,500</td><td>未付</td><td class="dim"></td></tr><tr><td>接駁車費用</td><td class="r">NT$ 400</td><td>未付</td><td class="dim"></td></tr><tr><td>山屋伙食</td><td class="r">NT$ 1,050</td><td>未付</td><td class="dim"></td></tr><tr><td>其他</td><td class="r">NT$ 0</td><td>未付</td><td class="dim"></td></tr></table><div class="total">總計 NT$ 3,450</div></section>
-<section class="card"><span class="stage">ITEMS</span><h2>裝備檢查表</h2><div class="cols"><div><h3>必備</h3><ul><li>☐ 登山背包</li><li>☐ 登山鞋</li><li>☐ 雨衣雨褲</li><li>☐ 頭燈</li><li>☐ 保暖衣物</li><li>☐ 行動糧</li><li>☐ 水壺</li><li>☐ 個人藥品</li><li>☐ 證件與入園證</li></ul></div><div><h3>選配</h3><ul><li>☐ 登山杖</li><li>☐ 相機</li><li>☐ 行動電源</li><li>☐ 拖鞋</li><li>☐ 零食</li><li>☐ 耳塞</li></ul></div></div></section>
+<section class="card"><span class="stage">ITEMS</span><h2>裝備檢查表</h2><div class="cols"><div><h3>必備</h3><ul><li><label class="gear"><input type="checkbox" data-gear="0"><span>登山背包</span></label></li><li><label class="gear"><input type="checkbox" data-gear="1"><span>登山鞋</span></label></li><li><label class="gear"><input type="checkbox" data-gear="2"><span>雨衣雨褲</span></label></li><li><label class="gear"><input type="checkbox" data-gear="3"><span>頭燈</span></label></li><li><label class="gear"><input type="checkbox" data-gear="4"><span>保暖衣物</span></label></li><li><label class="gear"><input type="checkbox" data-gear="5"><span>行動糧</span></label></li><li><label class="gear"><input type="checkbox" data-gear="6"><span>水壺</span></label></li><li><label class="gear"><input type="checkbox" data-gear="7"><span>個人藥品</span></label></li><li><label class="gear"><input type="checkbox" data-gear="8"><span>證件與入園證</span></label></li></ul></div><div><h3>選配</h3><ul><li><label class="gear"><input type="checkbox" data-gear="9"><span>登山杖</span></label></li><li><label class="gear"><input type="checkbox" data-gear="10"><span>相機</span></label></li><li><label class="gear"><input type="checkbox" data-gear="11"><span>行動電源</span></label></li><li><label class="gear"><input type="checkbox" data-gear="12"><span>拖鞋</span></label></li><li><label class="gear"><input type="checkbox" data-gear="13"><span>零食</span></label></li><li><label class="gear"><input type="checkbox" data-gear="14"><span>耳塞</span></label></li></ul></div></div><p class="hint">點方框就能勾選確認，勾選狀態會存在這台裝置的瀏覽器裡，下次打開還在。</p></section>
 
 <p class="foot">♥ PRESS START · HIKING ARCADE ♥</p>
-</div></body></html>
+</div>
+<script>
+(function(){
+  var stamp="oih86";
+  var boxes=[].slice.call(document.querySelectorAll("input[type=checkbox][data-gear]"));
+  var storeKey="hiking-arcade-gear:"+location.pathname;
+  var saved=null;
+  try{saved=JSON.parse(localStorage.getItem(storeKey)||"null");}catch(e){}
+  if(saved&&saved.stamp===stamp&&saved.states){
+    boxes.forEach(function(b){
+      var v=saved.states[b.getAttribute("data-gear")];
+      if(typeof v==="boolean")b.checked=v;
+    });
+  }
+  function render(){
+    var done=boxes.filter(function(b){return b.checked;}).length;
+    var pct=boxes.length?Math.round(done/boxes.length*100):0;
+    var fill=document.getElementById("xpfill");
+    if(fill)fill.style.width=pct+"%";
+    var tag=document.getElementById("xppct");
+    if(tag)tag.textContent="裝備完成 "+pct+"%";
+    boxes.forEach(function(b){b.parentNode.classList.toggle("done",b.checked);});
+  }
+  function save(){
+    var states={};
+    boxes.forEach(function(b){states[b.getAttribute("data-gear")]=b.checked;});
+    try{localStorage.setItem(storeKey,JSON.stringify({stamp:stamp,states:states}));}catch(e){}
+  }
+  boxes.forEach(function(b){b.addEventListener("change",function(){render();save();});});
+  render();
+})();
+</script>
+</body></html>
