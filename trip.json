@@ -1,0 +1,124 @@
+{
+  "routeName": "玉山主峰",
+  "startDate": "2027-06-12",
+  "endDate": "2027-06-13",
+  "notes": "",
+  "lodging": [
+    {
+      "name": "排雲山莊",
+      "nightLabel": "",
+      "note": "床位12-15"
+    }
+  ],
+  "budget": [
+    {
+      "label": "車資",
+      "amount": 500,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "山屋規費",
+      "amount": 1500,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "接駁車費用",
+      "amount": 400,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "山屋伙食",
+      "amount": 1050,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "其他",
+      "amount": 0,
+      "note": "",
+      "paid": false
+    }
+  ],
+  "gear": [
+    {
+      "label": "登山背包",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "登山杖",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "登山鞋",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "相機",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "雨衣雨褲",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "行動電源",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "頭燈",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "拖鞋",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "保暖衣物",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "零食",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "行動糧",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "耳塞",
+      "kind": "optional",
+      "checked": false
+    },
+    {
+      "label": "水壺",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "個人藥品",
+      "kind": "required",
+      "checked": false
+    },
+    {
+      "label": "證件與入園證",
+      "kind": "required",
+      "checked": false
+    }
+  ],
+  "days": [],
+  "updatedAt": "2026-12-14T03:18:38.197Z"
+}
